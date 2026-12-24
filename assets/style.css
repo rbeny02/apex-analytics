@@ -1,0 +1,126 @@
+/* Main application */
+
+.stApp {
+    background-color: #000000;
+    color: #FFFFFF;
+}
+
+/* Sidebar */
+
+[data-testid="stSidebar"] {
+    background-color: #080808;
+    border-right: 1px solid #252525;
+}
+
+/* Brand */
+
+.brand {
+    font-size: 32px;
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -1px;
+    color: #FFFFFF;
+}
+
+.brand-accent {
+    color: #FF1801;
+}
+
+.brand-subtitle {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #A1A1AA;
+    margin-bottom: 30px;
+}
+
+/* Race header */
+
+.race-label {
+    color: #FF1801;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.race-title {
+    font-size: clamp(32px, 5vw, 64px);
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -2px;
+    line-height: 1.1;
+    margin: 12px 0;
+}
+
+.race-subtitle {
+    font-size: 16px;
+    color: #A1A1AA;
+    margin-bottom: 30px;
+}
+
+/* Section titles */
+
+.section-title {
+    font-size: 20px;
+    font-weight: 700;
+    border-left: 4px solid #FF1801;
+    padding-left: 12px;
+    margin: 24px 0;
+}
+
+/* Performance metric cards */
+
+.metric-card {
+    position: relative;
+    background-color: #101010;
+    border: 1px solid #222222;
+    border-radius: 14px;
+    padding: 20px;
+    min-height: 145px;
+    box-sizing: border-box;
+    overflow: hidden;
+    transition: all 0.25s ease;
+}
+
+.metric-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+    background-color: #151515;
+}
+
+.metric-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 22px;
+    width: 42px;
+    height: 3px;
+    border-radius: 0 0 4px 4px;
+    background-color: var(--accent);
+}
+
+.metric-label {
+    color: #A1A1AA;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.metric-value {
+    color: #FFFFFF;
+    font-size: clamp(24px, 2.2vw, 42px);
+    font-weight: 800;
+    letter-spacing: -1px;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.metric-description {
+    color: #A1A1AA;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.5;
+}

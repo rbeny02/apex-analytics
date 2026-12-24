@@ -44,6 +44,22 @@ def get_race_results(season, round_number):
 
     return race_results
 
+def get_race_schedule(season):
+    """Fetch the Formula 1 race calendar for a given season."""
+
+    ergast = Ergast()
+
+    schedule = ergast.get_race_schedule(season=season)
+
+    selected_columns = [
+        "round",
+        "raceName",
+        "circuitName",
+        "country",
+        "raceDate"
+    ]
+
+    return schedule[selected_columns].copy()
 
 if __name__ == "__main__":
     results = get_race_results(2024, 16)
