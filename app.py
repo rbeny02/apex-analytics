@@ -5,7 +5,7 @@ from src.components import render_metric_card, render_classification
 from src.formatters import format_lap_time
 from src.team_colors import get_team_color
 from src.data_loader import get_race_results, get_race_schedule
-
+from src.visualizations import create_position_change_chart
 
 # Page configuration
 st.set_page_config(
@@ -205,3 +205,24 @@ st.markdown(
 
 render_classification(race_results)
 
+# Position change analysis
+st.markdown(
+    '<div class="section-title">Position Changes</div>',
+    unsafe_allow_html=True
+)
+
+st.caption(
+    "Net positions gained or lost from the starting grid "
+    "to the final classification. Pit lane starts are excluded."
+)
+
+position_chart = create_position_change_chart(race_results)
+
+st.plotly_chart(
+    position_chart,
+    width="stretch",
+    theme=None,
+    config={
+        "displayModeBar": False
+    }
+)
