@@ -1,11 +1,17 @@
 from pathlib import Path
-from src.race_analysis import get_race_statistics
 import streamlit as st
 from src.components import render_metric_card, render_classification
 from src.formatters import format_lap_time
 from src.team_colors import get_team_color
 from src.data_loader import get_race_results, get_race_schedule
-from src.visualizations import create_position_change_chart
+from src.visualizations import (
+    create_position_change_chart,
+    create_team_points_chart
+)
+from src.race_analysis import (
+    get_race_statistics,
+    get_team_points
+)
 
 # Page configuration
 st.set_page_config(
@@ -197,6 +203,53 @@ with col4:
         "#FF4545"
     )
       
+# Race performance analysis
+left_chart, right_chart = st.columns(2, gap="large")
+
+# Position changes
+with left_chart:
+
+    st.markdown(
+        '<div class="section-title">Position Changes</div>',
+        unsafe_allow_html=True
+    )
+
+    st.caption("Net positions gained or lost during the race.")
+
+    position_chart = create_position_change_chart(race_results)
+
+    st.plotly_chart(
+        position_chart,
+        width="stretch",
+        theme=None,
+        config={
+            "displayModeBar": False
+        }
+    )
+
+# Constructor performance
+with right_chart:
+
+    st.markdown(
+        '<div class="section-title">Team Performance</div>',
+        unsafe_allow_html=True
+    )
+
+    st.caption("Total race points scored by each constructor.")
+
+    team_points = get_team_points(race_results)
+
+    team_chart = create_team_points_chart(team_points)
+
+    st.plotly_chart(
+        team_chart,
+        width="stretch",
+        theme=None,
+        config={
+            "displayModeBar": False
+        }
+    )
+
 # Race classification
 st.markdown(
     '<div class="section-title">Race Classification</div>',
@@ -204,25 +257,3 @@ st.markdown(
 )
 
 render_classification(race_results)
-
-# Position change analysis
-st.markdown(
-    '<div class="section-title">Position Changes</div>',
-    unsafe_allow_html=True
-)
-
-st.caption(
-    "Net positions gained or lost from the starting grid "
-    "to the final classification. Pit lane starts are excluded."
-)
-
-position_chart = create_position_change_chart(race_results)
-
-st.plotly_chart(
-    position_chart,
-    width="stretch",
-    theme=None,
-    config={
-        "displayModeBar": False
-    }
-)

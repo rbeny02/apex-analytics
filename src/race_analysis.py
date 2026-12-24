@@ -72,3 +72,15 @@ def get_race_statistics(results):
         "retirements": len(retirements),
         "retired_drivers": retirements["driver"].tolist()
     }
+
+def get_team_points(results):
+    """Calculate total race points scored by each constructor."""
+
+    team_points = (
+        results.groupby("constructorName", as_index=False)["points"]
+        .sum()
+        .sort_values(by="points", ascending=False)
+        .reset_index(drop=True)
+    )
+
+    return team_points

@@ -1,5 +1,5 @@
 import plotly.graph_objects as go
-
+from src.team_colors import get_team_color
 
 def create_position_change_chart(results):
     """Create an interactive race position change chart."""
@@ -37,12 +37,15 @@ def create_position_change_chart(results):
             y=data["driverCode"],
             orientation="h",
             marker_color=colors,
+
+            # Text-related arguments
             text=[
-                f"{value:+d}" if value != 0 else "0"
+                f"{value:+d}" if value != 0 else ""
                 for value in data["positions_gained"]
             ],
             textposition="outside",
-            cliponaxis=False,
+
+            # Hover and custom data
             customdata=data[
                 ["driver", "constructorName", "grid", "position", "status"]
             ].values,
@@ -54,7 +57,10 @@ def create_position_change_chart(results):
                 "Position change: %{x:+d}<br>"
                 "Status: %{customdata[4]}"
                 "<extra></extra>"
-            )
+            ),
+
+            # Other display arguments
+            cliponaxis=False
         )
     )
 
@@ -122,4 +128,83 @@ def create_position_change_chart(results):
     categoryorder="array",
     categoryarray=data["driverCode"].tolist()
 )
+    return fig
+
+def create_team_points_chart(team_points):
+    """Create an interactive constructor race points chart."""
+
+    # Sort teams for horizontal display
+    data = team_points.sort_values(
+        by="points",
+        ascending=True
+    ).copy()
+
+    # Assign team colors
+    colors = []
+
+    for team in data["constructorName"]:
+        colors.append(get_team_color(team))
+
+    # Create figure
+    fig = go.Figure()
+
+    # Add horizontal bars
+    fig.add_trace(
+        go.Bar(
+            x=data["points"],
+            y=data["constructorName"],
+            orientation="h",
+            marker_color=colors,
+            text=[f"{points:g}" for points in data["points"]],
+            texttemplate="%{text}",
+            textposition="outside",
+            cliponaxis=False,
+            hovertemplate=(
+                "<b>%{y}</b><br>"
+                "Race points: %{text}"
+                "<extra></extra>"
+            )
+        )
+    )
+
+    # Configure chart appearance
+    fig.update_layout(
+        height=450,
+        paper_bgcolor="#000000",
+        plot_bgcolor="#000000",
+        font=dict(
+            color="#FFFFFF",
+            family="Arial",
+            size=11
+        ),
+        margin=dict(
+            l=110,
+            r=40,
+            t=10,
+            b=35
+        ),
+        showlegend=False,
+        bargap=0.45,
+        hoverlabel=dict(
+            bgcolor="#151515",
+            font_color="#FFFFFF",
+            bordercolor="#333333"
+        )
+    )
+
+    # Configure horizontal axis
+    fig.update_xaxes(
+        title="Race Points",
+        gridcolor="#1C1C1C",
+        zeroline=False,
+        rangemode="tozero"
+    )
+
+    # Configure vertical axis
+    fig.update_yaxes(
+        showgrid=False,
+        automargin=True, 
+        ticksuffix="   "
+    )
+
     return fig
