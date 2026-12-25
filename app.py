@@ -1,16 +1,17 @@
 from pathlib import Path
+
 import streamlit as st
+
+from src.circuit_data import get_circuit_data
 from src.components import render_metric_card, render_classification
-from src.formatters import format_lap_time
-from src.team_colors import get_team_color
 from src.data_loader import get_race_results, get_race_schedule
+from src.formatters import format_lap_time
+from src.race_analysis import get_race_statistics, get_team_points
+from src.team_colors import get_team_color
 from src.visualizations import (
     create_position_change_chart,
-    create_team_points_chart
-)
-from src.race_analysis import (
-    get_race_statistics,
-    get_team_points
+    create_team_points_chart,
+    create_circuit_map
 )
 
 # Page configuration
@@ -88,30 +89,15 @@ with st.sidebar:
 
     st.caption("APEX ANALYTICS · V0.1")
 
-# Race header
-st.markdown(
-    f"""
-    <div class="race-label">
-        ROUND {round_number} / {season}
-    </div>
-
-    <div class="race-title">
-        {selected_race.upper()}
-    </div>
-
-    <div class="race-subtitle">
-        {circuit_name} · {country}
-    </div>
-    """,
-    unsafe_allow_html=True
-)
-
 # Load race data
 with st.spinner("Loading race data..."):
-    race_results = get_race_results(season, round_number)
 
+    try:
+        race_results = get_race_results(season, round_number)
 
-
+    except ValueError:
+        st.info("Race results are not available yet.")
+        st.stop()
 
 
 # Calculate race statistics
@@ -122,13 +108,103 @@ fastest_driver = stats["fastest_driver"]
 biggest_gainer = stats["biggest_gainer"]
 retirements = stats["retirements"]
 
+# Load circuit information
+winner_color = get_team_color(winner["constructorName"])
+
+circuit = get_circuit_data(selected_race, season) 
+
+# Create header layout
+if circuit is not None:
+    header_left, header_right = st.columns(
+        [1.8, 1],
+        gap="large",
+        vertical_alignment="center"
+    )
+else:
+    header_left = st.container()
+
+
+# Race information
+with header_left:
+
+    st.markdown(
+        f"""
+        <div class="race-label">
+            ROUND {round_number} / {season}
+        </div>
+
+        <div class="race-title">
+            {selected_race.upper()}
+        </div>
+
+        <div class="race-subtitle">
+            {circuit_name} · {country}
+        </div>
+        """,
+        unsafe_allow_html=True
+    )
+
+
+ # Circuit visualization
+if circuit is not None:
+
+    with header_right:
+
+        circuit_map = create_circuit_map(
+            circuit["coordinates"],
+            winner_color
+        )
+
+        st.plotly_chart(
+            circuit_map,
+            width="stretch",
+            theme=None,
+            config={
+                "displayModeBar": False,
+                "staticPlot": True
+            }
+        )
+
+        # Circuit technical specifications
+        st.html(
+            f"""
+            <div class="circuit-specs">
+                <div class="circuit-stat">
+                    <div class="circuit-stat-label">Length</div>
+                    <div class="circuit-stat-value">
+                        {circuit["length"]:.3f} km
+                    </div>
+                </div>
+
+                <div class="circuit-stat">
+                    <div class="circuit-stat-label">Turns</div>
+                    <div class="circuit-stat-value">
+                        {circuit["turns"]}
+                    </div>
+                </div>
+
+                <div class="circuit-stat">
+                    <div class="circuit-stat-label">Laps</div>
+                    <div class="circuit-stat-value">
+                        {circuit["laps"]}
+                    </div>
+                </div>
+
+                <div class="circuit-stat">
+                    <div class="circuit-stat-label">Distance</div>
+                    <div class="circuit-stat-value">
+                        {circuit["distance"]:.3f} km
+                    </div>
+                </div>
+            </div>
+            """
+        )       
+
 # Create metric cards
 col1, col2, col3, col4 = st.columns(4)
 
 # Race winner
 with col1:
-
-    winner_color = get_team_color(winner["constructorName"])
 
     render_metric_card(
         "Race Winner",
@@ -137,6 +213,7 @@ with col1:
         winner_color
     )
 
+    
 # Fastest lap
 with col2:
 
