@@ -1,5 +1,6 @@
 import plotly.graph_objects as go
 from src.team_colors import get_team_color
+from math import cos, radians
 
 def create_position_change_chart(results):
     """Create an interactive race position change chart."""
@@ -205,6 +206,70 @@ def create_team_points_chart(team_points):
         showgrid=False,
         automargin=True, 
         ticksuffix="   "
+    )
+
+    return fig
+
+def create_circuit_map(coordinates, team_color):
+    """Draw a circuit outline using geographic coordinates."""
+
+    longitude = [point[0] for point in coordinates]
+    latitude = [point[1] for point in coordinates]
+
+    # Correct geographic proportions
+    mean_latitude = sum(latitude) / len(latitude)
+
+    x = [
+        (value - longitude[0]) * cos(radians(mean_latitude))
+        for value in longitude
+    ]
+
+    y = [
+        value - latitude[0]
+        for value in latitude
+    ]
+
+    fig = go.Figure()
+
+    # Circuit outline
+    fig.add_trace(
+        go.Scatter(
+            x=x,
+            y=y,
+            mode="lines",
+            line=dict(
+                color=team_color,
+                width=4
+            ),
+            hoverinfo="skip"
+        )
+    )
+
+    # Configure appearance
+    fig.update_layout(
+        height=160,
+        paper_bgcolor="rgba(0,0,0,0)",
+        plot_bgcolor="rgba(0,0,0,0)",
+        margin=dict(
+            l=12,
+            r=12,
+            t=16,
+            b=12
+        ),
+        showlegend=False,
+        dragmode=False
+    )
+
+    fig.update_xaxes(
+        visible=False,
+        fixedrange=True
+    )
+
+    fig.update_yaxes(
+        visible=False,
+        scaleanchor="x",
+        scaleratio=1,
+        fixedrange=True
     )
 
     return fig
