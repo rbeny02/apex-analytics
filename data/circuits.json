@@ -1,0 +1,1047 @@
+{
+  "2022": {
+    "Bahrain Grand Prix": {
+      "circuit_id": "bahrain",
+      "file": "bh-2002",
+      "length": 5.412,
+      "turns": 15,
+      "laps": 57,
+      "distance": 308.238,
+      "source": "https://www.formula1.com/en/racing/2022/bahrain"
+    },
+    "Saudi Arabian Grand Prix": {
+      "circuit_id": "jeddah",
+      "file": "sa-2021",
+      "length": 6.174,
+      "turns": 27,
+      "laps": 50,
+      "distance": 308.45,
+      "source": "https://www.formula1.com/en/racing/2022/saudi-arabia"
+    },
+    "Australian Grand Prix": {
+      "circuit_id": "albert_park",
+      "file": "au-1953",
+      "length": 5.278,
+      "turns": 14,
+      "laps": 58,
+      "distance": 306.124,
+      "source": "https://www.formula1.com/en/racing/2022/australia"
+    },
+    "Emilia Romagna Grand Prix": {
+      "circuit_id": "imola",
+      "file": "it-1953",
+      "length": 4.909,
+      "turns": 19,
+      "laps": 63,
+      "distance": 309.049,
+      "source": "https://www.formula1.com/en/racing/2022/emiliaromagna"
+    },
+    "Miami Grand Prix": {
+      "circuit_id": "miami",
+      "file": "us-2022",
+      "length": 5.412,
+      "turns": 19,
+      "laps": 57,
+      "distance": 308.326,
+      "source": "https://www.formula1.com/en/racing/2022/miami"
+    },
+    "Spanish Grand Prix": {
+      "circuit_id": "catalunya",
+      "file": "es-1991",
+      "length": 4.675,
+      "turns": 16,
+      "laps": 66,
+      "distance": 308.424,
+      "source": "https://www.formula1.com/en/racing/2022/spain"
+    },
+    "Monaco Grand Prix": {
+      "circuit_id": "monaco",
+      "file": "mc-1929",
+      "length": 3.337,
+      "turns": 19,
+      "laps": 78,
+      "distance": 260.286,
+      "source": "https://www.formula1.com/en/racing/2022/monaco"
+    },
+    "Azerbaijan Grand Prix": {
+      "circuit_id": "baku",
+      "file": "az-2016",
+      "length": 6.003,
+      "turns": 20,
+      "laps": 51,
+      "distance": 306.049,
+      "source": "https://www.formula1.com/en/racing/2022/azerbaijan"
+    },
+    "Canadian Grand Prix": {
+      "circuit_id": "villeneuve",
+      "file": "ca-1978",
+      "length": 4.361,
+      "turns": 14,
+      "laps": 70,
+      "distance": 305.27,
+      "source": "https://www.formula1.com/en/racing/2022/canada"
+    },
+    "British Grand Prix": {
+      "circuit_id": "silverstone",
+      "file": "gb-1948",
+      "length": 5.891,
+      "turns": 18,
+      "laps": 52,
+      "distance": 306.198,
+      "source": "https://www.formula1.com/en/racing/2022/great-britain"
+    },
+    "Austrian Grand Prix": {
+      "circuit_id": "red_bull_ring",
+      "file": "at-1969",
+      "length": 4.318,
+      "turns": 10,
+      "laps": 71,
+      "distance": 306.452,
+      "source": "https://www.formula1.com/en/racing/2022/austria"
+    },
+    "French Grand Prix": {
+      "circuit_id": "ricard",
+      "file": "fr-1969",
+      "length": 5.842,
+      "turns": 15,
+      "laps": 53,
+      "distance": 309.69,
+      "source": "https://www.formula1.com/en/racing/2022/france"
+    },
+    "Hungarian Grand Prix": {
+      "circuit_id": "hungaroring",
+      "file": "hu-1986",
+      "length": 4.381,
+      "turns": 14,
+      "laps": 70,
+      "distance": 306.63,
+      "source": "https://www.formula1.com/en/racing/2022/hungary"
+    },
+    "Belgian Grand Prix": {
+      "circuit_id": "spa",
+      "file": "be-1925",
+      "length": 7.004,
+      "turns": 19,
+      "laps": 44,
+      "distance": 308.052,
+      "source": "https://www.formula1.com/en/racing/2022/belgium"
+    },
+    "Dutch Grand Prix": {
+      "circuit_id": "zandvoort",
+      "file": "nl-1948",
+      "length": 4.259,
+      "turns": 14,
+      "laps": 72,
+      "distance": 306.587,
+      "source": "https://www.formula1.com/en/racing/2022/netherlands"
+    },
+    "Italian Grand Prix": {
+      "circuit_id": "monza",
+      "file": "it-1922",
+      "length": 5.793,
+      "turns": 11,
+      "laps": 53,
+      "distance": 306.72,
+      "source": "https://www.formula1.com/en/racing/2022/italy"
+    },
+    "Singapore Grand Prix": {
+      "circuit_id": "marina_bay",
+      "file": "sg-2008",
+      "length": 5.063,
+      "turns": 23,
+      "laps": 61,
+      "distance": 308.706,
+      "source": "https://www.formula1.com/en/racing/2022/singapore"
+    },
+    "Japanese Grand Prix": {
+      "circuit_id": "suzuka",
+      "file": "jp-1962",
+      "length": 5.807,
+      "turns": 18,
+      "laps": 53,
+      "distance": 307.471,
+      "source": "https://www.formula1.com/en/racing/2022/japan"
+    },
+    "United States Grand Prix": {
+      "circuit_id": "americas",
+      "file": "us-2012",
+      "length": 5.513,
+      "turns": 20,
+      "laps": 56,
+      "distance": 308.405,
+      "source": "https://www.formula1.com/en/racing/2022/united-states"
+    },
+    "Mexico City Grand Prix": {
+      "circuit_id": "rodriguez",
+      "file": "mx-1962",
+      "length": 4.304,
+      "turns": 17,
+      "laps": 71,
+      "distance": 305.354,
+      "source": "https://www.formula1.com/en/racing/2022/mexico"
+    },
+    "São Paulo Grand Prix": {
+      "circuit_id": "interlagos",
+      "file": "br-1940",
+      "length": 4.309,
+      "turns": 15,
+      "laps": 71,
+      "distance": 305.879,
+      "source": "https://www.formula1.com/en/racing/2022/brazil"
+    },
+    "Abu Dhabi Grand Prix": {
+      "circuit_id": "yas_marina",
+      "file": "ae-2009",
+      "length": 5.281,
+      "turns": 16,
+      "laps": 58,
+      "distance": 306.183,
+      "source": "https://www.formula1.com/en/racing/2022/united-arab-emirates"
+    }
+  },
+  "2023": {
+    "Bahrain Grand Prix": {
+      "circuit_id": "bahrain",
+      "file": "bh-2002",
+      "length": 5.412,
+      "turns": 15,
+      "laps": 57,
+      "distance": 308.238,
+      "source": "https://www.formula1.com/en/racing/2023/bahrain"
+    },
+    "Saudi Arabian Grand Prix": {
+      "circuit_id": "jeddah",
+      "file": "sa-2021",
+      "length": 6.174,
+      "turns": 27,
+      "laps": 50,
+      "distance": 308.45,
+      "source": "https://www.formula1.com/en/racing/2023/saudi-arabia"
+    },
+    "Australian Grand Prix": {
+      "circuit_id": "albert_park",
+      "file": "au-1953",
+      "length": 5.278,
+      "turns": 14,
+      "laps": 58,
+      "distance": 306.124,
+      "source": "https://www.formula1.com/en/racing/2023/australia"
+    },
+    "Azerbaijan Grand Prix": {
+      "circuit_id": "baku",
+      "file": "az-2016",
+      "length": 6.003,
+      "turns": 20,
+      "laps": 51,
+      "distance": 306.049,
+      "source": "https://www.formula1.com/en/racing/2023/azerbaijan"
+    },
+    "Miami Grand Prix": {
+      "circuit_id": "miami",
+      "file": "us-2022",
+      "length": 5.412,
+      "turns": 19,
+      "laps": 57,
+      "distance": 308.326,
+      "source": "https://www.formula1.com/en/racing/2023/miami"
+    },
+    "Monaco Grand Prix": {
+      "circuit_id": "monaco",
+      "file": "mc-1929",
+      "length": 3.337,
+      "turns": 19,
+      "laps": 78,
+      "distance": 260.286,
+      "source": "https://www.formula1.com/en/racing/2023/monaco"
+    },
+    "Spanish Grand Prix": {
+      "circuit_id": "catalunya",
+      "file": "es-1991",
+      "length": 4.657,
+      "turns": 14,
+      "laps": 66,
+      "distance": 307.236,
+      "source": "https://www.formula1.com/en/racing/2023/spain"
+    },
+    "Canadian Grand Prix": {
+      "circuit_id": "villeneuve",
+      "file": "ca-1978",
+      "length": 4.361,
+      "turns": 14,
+      "laps": 70,
+      "distance": 305.27,
+      "source": "https://www.formula1.com/en/racing/2023/canada"
+    },
+    "Austrian Grand Prix": {
+      "circuit_id": "red_bull_ring",
+      "file": "at-1969",
+      "length": 4.318,
+      "turns": 10,
+      "laps": 71,
+      "distance": 306.452,
+      "source": "https://www.formula1.com/en/racing/2023/austria"
+    },
+    "British Grand Prix": {
+      "circuit_id": "silverstone",
+      "file": "gb-1948",
+      "length": 5.891,
+      "turns": 18,
+      "laps": 52,
+      "distance": 306.198,
+      "source": "https://www.formula1.com/en/racing/2023/great-britain"
+    },
+    "Hungarian Grand Prix": {
+      "circuit_id": "hungaroring",
+      "file": "hu-1986",
+      "length": 4.381,
+      "turns": 14,
+      "laps": 70,
+      "distance": 306.63,
+      "source": "https://www.formula1.com/en/racing/2023/hungary"
+    },
+    "Belgian Grand Prix": {
+      "circuit_id": "spa",
+      "file": "be-1925",
+      "length": 7.004,
+      "turns": 19,
+      "laps": 44,
+      "distance": 308.052,
+      "source": "https://www.formula1.com/en/racing/2023/belgium"
+    },
+    "Dutch Grand Prix": {
+      "circuit_id": "zandvoort",
+      "file": "nl-1948",
+      "length": 4.259,
+      "turns": 14,
+      "laps": 72,
+      "distance": 306.587,
+      "source": "https://www.formula1.com/en/racing/2023/netherlands"
+    },
+    "Italian Grand Prix": {
+      "circuit_id": "monza",
+      "file": "it-1922",
+      "length": 5.793,
+      "turns": 11,
+      "laps": 53,
+      "distance": 306.72,
+      "source": "https://www.formula1.com/en/racing/2023/italy"
+    },
+    "Singapore Grand Prix": {
+      "circuit_id": "marina_bay",
+      "file": "sg-2008",
+      "length": 4.94,
+      "turns": 19,
+      "laps": 62,
+      "distance": 306.143,
+      "source": "https://www.formula1.com/en/racing/2023/singapore"
+    },
+    "Japanese Grand Prix": {
+      "circuit_id": "suzuka",
+      "file": "jp-1962",
+      "length": 5.807,
+      "turns": 18,
+      "laps": 53,
+      "distance": 307.471,
+      "source": "https://www.formula1.com/en/racing/2023/japan"
+    },
+    "Qatar Grand Prix": {
+      "circuit_id": "losail",
+      "file": "qa-2004",
+      "length": 5.419,
+      "turns": 16,
+      "laps": 57,
+      "distance": 308.826,
+      "source": "https://www.formula1.com/en/racing/2023/qatar"
+    },
+    "United States Grand Prix": {
+      "circuit_id": "americas",
+      "file": "us-2012",
+      "length": 5.513,
+      "turns": 20,
+      "laps": 56,
+      "distance": 308.405,
+      "source": "https://www.formula1.com/en/racing/2023/united-states"
+    },
+    "Mexico City Grand Prix": {
+      "circuit_id": "rodriguez",
+      "file": "mx-1962",
+      "length": 4.304,
+      "turns": 17,
+      "laps": 71,
+      "distance": 305.354,
+      "source": "https://www.formula1.com/en/racing/2023/mexico"
+    },
+    "São Paulo Grand Prix": {
+      "circuit_id": "interlagos",
+      "file": "br-1940",
+      "length": 4.309,
+      "turns": 15,
+      "laps": 71,
+      "distance": 305.879,
+      "source": "https://www.formula1.com/en/racing/2023/brazil"
+    },
+    "Las Vegas Grand Prix": {
+      "circuit_id": "vegas",
+      "file": "us-2023",
+      "length": 6.201,
+      "turns": 17,
+      "laps": 50,
+      "distance": 309.958,
+      "source": "https://www.fia.com/sites/default/files/decision-document/2023%20Las%20Vegas%20Grand%20Prix%20-%20Final%20Race%20Classification.pdf"
+    },
+    "Abu Dhabi Grand Prix": {
+      "circuit_id": "yas_marina",
+      "file": "ae-2009",
+      "length": 5.281,
+      "turns": 16,
+      "laps": 58,
+      "distance": 306.183,
+      "source": "https://www.formula1.com/en/racing/2023/united-arab-emirates"
+    }
+  },
+  "2024": {
+    "Bahrain Grand Prix": {
+      "circuit_id": "bahrain",
+      "file": "bh-2002",
+      "length": 5.412,
+      "turns": 15,
+      "laps": 57,
+      "distance": 308.238,
+      "source": "https://www.formula1.com/en/racing/2024/bahrain"
+    },
+    "Saudi Arabian Grand Prix": {
+      "circuit_id": "jeddah",
+      "file": "sa-2021",
+      "length": 6.174,
+      "turns": 27,
+      "laps": 50,
+      "distance": 308.45,
+      "source": "https://www.formula1.com/en/racing/2024/saudi-arabia"
+    },
+    "Australian Grand Prix": {
+      "circuit_id": "albert_park",
+      "file": "au-1953",
+      "length": 5.278,
+      "turns": 14,
+      "laps": 58,
+      "distance": 306.124,
+      "source": "https://www.formula1.com/en/racing/2024/australia"
+    },
+    "Japanese Grand Prix": {
+      "circuit_id": "suzuka",
+      "file": "jp-1962",
+      "length": 5.807,
+      "turns": 18,
+      "laps": 53,
+      "distance": 307.471,
+      "source": "https://www.formula1.com/en/racing/2024/japan"
+    },
+    "Chinese Grand Prix": {
+      "circuit_id": "shanghai",
+      "file": "cn-2004",
+      "length": 5.451,
+      "turns": 16,
+      "laps": 56,
+      "distance": 305.066,
+      "source": "https://www.formula1.com/en/racing/2024/china"
+    },
+    "Miami Grand Prix": {
+      "circuit_id": "miami",
+      "file": "us-2022",
+      "length": 5.412,
+      "turns": 19,
+      "laps": 57,
+      "distance": 308.326,
+      "source": "https://www.formula1.com/en/racing/2024/miami"
+    },
+    "Emilia Romagna Grand Prix": {
+      "circuit_id": "imola",
+      "file": "it-1953",
+      "length": 4.909,
+      "turns": 19,
+      "laps": 63,
+      "distance": 309.049,
+      "source": "https://www.formula1.com/en/racing/2024/emiliaromagna"
+    },
+    "Monaco Grand Prix": {
+      "circuit_id": "monaco",
+      "file": "mc-1929",
+      "length": 3.337,
+      "turns": 19,
+      "laps": 78,
+      "distance": 260.286,
+      "source": "https://www.formula1.com/en/racing/2024/monaco"
+    },
+    "Canadian Grand Prix": {
+      "circuit_id": "villeneuve",
+      "file": "ca-1978",
+      "length": 4.361,
+      "turns": 14,
+      "laps": 70,
+      "distance": 305.27,
+      "source": "https://www.formula1.com/en/racing/2024/canada"
+    },
+    "Spanish Grand Prix": {
+      "circuit_id": "catalunya",
+      "file": "es-1991",
+      "length": 4.657,
+      "turns": 14,
+      "laps": 66,
+      "distance": 307.236,
+      "source": "https://www.formula1.com/en/racing/2024/spain"
+    },
+    "Austrian Grand Prix": {
+      "circuit_id": "red_bull_ring",
+      "file": "at-1969",
+      "length": 4.318,
+      "turns": 10,
+      "laps": 71,
+      "distance": 306.452,
+      "source": "https://www.formula1.com/en/racing/2024/austria"
+    },
+    "British Grand Prix": {
+      "circuit_id": "silverstone",
+      "file": "gb-1948",
+      "length": 5.891,
+      "turns": 18,
+      "laps": 52,
+      "distance": 306.198,
+      "source": "https://www.formula1.com/en/racing/2024/great-britain"
+    },
+    "Hungarian Grand Prix": {
+      "circuit_id": "hungaroring",
+      "file": "hu-1986",
+      "length": 4.381,
+      "turns": 14,
+      "laps": 70,
+      "distance": 306.63,
+      "source": "https://www.formula1.com/en/racing/2024/hungary"
+    },
+    "Belgian Grand Prix": {
+      "circuit_id": "spa",
+      "file": "be-1925",
+      "length": 7.004,
+      "turns": 19,
+      "laps": 44,
+      "distance": 308.052,
+      "source": "https://www.formula1.com/en/racing/2024/belgium"
+    },
+    "Dutch Grand Prix": {
+      "circuit_id": "zandvoort",
+      "file": "nl-1948",
+      "length": 4.259,
+      "turns": 14,
+      "laps": 72,
+      "distance": 306.587,
+      "source": "https://www.formula1.com/en/racing/2024/netherlands"
+    },
+    "Italian Grand Prix": {
+      "circuit_id": "monza",
+      "file": "it-1922",
+      "length": 5.793,
+      "turns": 11,
+      "laps": 53,
+      "distance": 306.72,
+      "source": "https://www.formula1.com/en/racing/2024/italy"
+    },
+    "Azerbaijan Grand Prix": {
+      "circuit_id": "baku",
+      "file": "az-2016",
+      "length": 6.003,
+      "turns": 20,
+      "laps": 51,
+      "distance": 306.049,
+      "source": "https://www.formula1.com/en/racing/2024/azerbaijan"
+    },
+    "Singapore Grand Prix": {
+      "circuit_id": "marina_bay",
+      "file": "sg-2008",
+      "length": 4.94,
+      "turns": 19,
+      "laps": 62,
+      "distance": 306.143,
+      "source": "https://www.formula1.com/en/racing/2024/singapore"
+    },
+    "United States Grand Prix": {
+      "circuit_id": "americas",
+      "file": "us-2012",
+      "length": 5.513,
+      "turns": 20,
+      "laps": 56,
+      "distance": 308.405,
+      "source": "https://www.formula1.com/en/racing/2024/united-states"
+    },
+    "Mexico City Grand Prix": {
+      "circuit_id": "rodriguez",
+      "file": "mx-1962",
+      "length": 4.304,
+      "turns": 17,
+      "laps": 71,
+      "distance": 305.354,
+      "source": "https://www.formula1.com/en/racing/2024/mexico"
+    },
+    "São Paulo Grand Prix": {
+      "circuit_id": "interlagos",
+      "file": "br-1940",
+      "length": 4.309,
+      "turns": 15,
+      "laps": 71,
+      "distance": 305.879,
+      "source": "https://www.formula1.com/en/racing/2024/brazil"
+    },
+    "Las Vegas Grand Prix": {
+      "circuit_id": "vegas",
+      "file": "us-2023",
+      "length": 6.201,
+      "turns": 17,
+      "laps": 50,
+      "distance": 309.958,
+      "source": "https://www.formula1.com/en/racing/2024/las-vegas"
+    },
+    "Qatar Grand Prix": {
+      "circuit_id": "losail",
+      "file": "qa-2004",
+      "length": 5.419,
+      "turns": 16,
+      "laps": 57,
+      "distance": 308.611,
+      "source": "https://www.formula1.com/en/racing/2024/qatar"
+    },
+    "Abu Dhabi Grand Prix": {
+      "circuit_id": "yas_marina",
+      "file": "ae-2009",
+      "length": 5.281,
+      "turns": 16,
+      "laps": 58,
+      "distance": 306.183,
+      "source": "https://www.formula1.com/en/racing/2024/united-arab-emirates"
+    }
+  },
+  "2025": {
+    "Australian Grand Prix": {
+      "circuit_id": "albert_park",
+      "file": "au-1953",
+      "length": 5.278,
+      "turns": 14,
+      "laps": 58,
+      "distance": 306.124,
+      "source": "https://www.formula1.com/en/racing/2025/australia"
+    },
+    "Chinese Grand Prix": {
+      "circuit_id": "shanghai",
+      "file": "cn-2004",
+      "length": 5.451,
+      "turns": 16,
+      "laps": 56,
+      "distance": 305.066,
+      "source": "https://www.formula1.com/en/racing/2025/china"
+    },
+    "Japanese Grand Prix": {
+      "circuit_id": "suzuka",
+      "file": "jp-1962",
+      "length": 5.807,
+      "turns": 18,
+      "laps": 53,
+      "distance": 307.471,
+      "source": "https://www.formula1.com/en/racing/2025/japan"
+    },
+    "Bahrain Grand Prix": {
+      "circuit_id": "bahrain",
+      "file": "bh-2002",
+      "length": 5.412,
+      "turns": 15,
+      "laps": 57,
+      "distance": 308.238,
+      "source": "https://www.formula1.com/en/racing/2025/bahrain"
+    },
+    "Saudi Arabian Grand Prix": {
+      "circuit_id": "jeddah",
+      "file": "sa-2021",
+      "length": 6.174,
+      "turns": 27,
+      "laps": 50,
+      "distance": 308.45,
+      "source": "https://www.formula1.com/en/racing/2025/saudi-arabia"
+    },
+    "Miami Grand Prix": {
+      "circuit_id": "miami",
+      "file": "us-2022",
+      "length": 5.412,
+      "turns": 19,
+      "laps": 57,
+      "distance": 308.326,
+      "source": "https://www.formula1.com/en/racing/2025/miami"
+    },
+    "Emilia Romagna Grand Prix": {
+      "circuit_id": "imola",
+      "file": "it-1953",
+      "length": 4.909,
+      "turns": 19,
+      "laps": 63,
+      "distance": 309.049,
+      "source": "https://www.formula1.com/en/racing/2025/emiliaromagna"
+    },
+    "Monaco Grand Prix": {
+      "circuit_id": "monaco",
+      "file": "mc-1929",
+      "length": 3.337,
+      "turns": 19,
+      "laps": 78,
+      "distance": 260.286,
+      "source": "https://www.formula1.com/en/racing/2025/monaco"
+    },
+    "Spanish Grand Prix": {
+      "circuit_id": "catalunya",
+      "file": "es-1991",
+      "length": 4.657,
+      "turns": 14,
+      "laps": 66,
+      "distance": 307.236,
+      "source": "https://www.formula1.com/en/racing/2025/spain"
+    },
+    "Canadian Grand Prix": {
+      "circuit_id": "villeneuve",
+      "file": "ca-1978",
+      "length": 4.361,
+      "turns": 14,
+      "laps": 70,
+      "distance": 305.27,
+      "source": "https://www.formula1.com/en/racing/2025/canada"
+    },
+    "Austrian Grand Prix": {
+      "circuit_id": "red_bull_ring",
+      "file": "at-1969",
+      "length": 4.326,
+      "turns": 10,
+      "laps": 71,
+      "distance": 307.018,
+      "source": "https://www.formula1.com/en/racing/2025/austria"
+    },
+    "British Grand Prix": {
+      "circuit_id": "silverstone",
+      "file": "gb-1948",
+      "length": 5.891,
+      "turns": 18,
+      "laps": 52,
+      "distance": 306.198,
+      "source": "https://www.formula1.com/en/racing/2025/great-britain"
+    },
+    "Belgian Grand Prix": {
+      "circuit_id": "spa",
+      "file": "be-1925",
+      "length": 7.004,
+      "turns": 19,
+      "laps": 44,
+      "distance": 308.052,
+      "source": "https://www.formula1.com/en/racing/2025/belgium"
+    },
+    "Hungarian Grand Prix": {
+      "circuit_id": "hungaroring",
+      "file": "hu-1986",
+      "length": 4.381,
+      "turns": 14,
+      "laps": 70,
+      "distance": 306.63,
+      "source": "https://www.formula1.com/en/racing/2025/hungary"
+    },
+    "Dutch Grand Prix": {
+      "circuit_id": "zandvoort",
+      "file": "nl-1948",
+      "length": 4.259,
+      "turns": 14,
+      "laps": 72,
+      "distance": 306.587,
+      "source": "https://www.formula1.com/en/racing/2025/netherlands"
+    },
+    "Italian Grand Prix": {
+      "circuit_id": "monza",
+      "file": "it-1922",
+      "length": 5.793,
+      "turns": 11,
+      "laps": 53,
+      "distance": 306.72,
+      "source": "https://www.formula1.com/en/racing/2025/italy"
+    },
+    "Azerbaijan Grand Prix": {
+      "circuit_id": "baku",
+      "file": "az-2016",
+      "length": 6.003,
+      "turns": 20,
+      "laps": 51,
+      "distance": 306.049,
+      "source": "https://www.formula1.com/en/racing/2025/azerbaijan"
+    },
+    "Singapore Grand Prix": {
+      "circuit_id": "marina_bay",
+      "file": "sg-2008",
+      "length": 4.927,
+      "turns": 19,
+      "laps": 62,
+      "distance": 305.337,
+      "source": "https://www.formula1.com/en/racing/2025/singapore"
+    },
+    "United States Grand Prix": {
+      "circuit_id": "americas",
+      "file": "us-2012",
+      "length": 5.513,
+      "turns": 20,
+      "laps": 56,
+      "distance": 308.405,
+      "source": "https://www.formula1.com/en/racing/2025/united-states"
+    },
+    "Mexico City Grand Prix": {
+      "circuit_id": "rodriguez",
+      "file": "mx-1962",
+      "length": 4.304,
+      "turns": 17,
+      "laps": 71,
+      "distance": 305.354,
+      "source": "https://www.formula1.com/en/racing/2025/mexico"
+    },
+    "São Paulo Grand Prix": {
+      "circuit_id": "interlagos",
+      "file": "br-1940",
+      "length": 4.309,
+      "turns": 15,
+      "laps": 71,
+      "distance": 305.879,
+      "source": "https://www.formula1.com/en/racing/2025/brazil"
+    },
+    "Las Vegas Grand Prix": {
+      "circuit_id": "vegas",
+      "file": "us-2023",
+      "length": 6.201,
+      "turns": 17,
+      "laps": 50,
+      "distance": 309.958,
+      "source": "https://www.formula1.com/en/racing/2025/las-vegas"
+    },
+    "Qatar Grand Prix": {
+      "circuit_id": "losail",
+      "file": "qa-2004",
+      "length": 5.419,
+      "turns": 16,
+      "laps": 57,
+      "distance": 308.611,
+      "source": "https://www.formula1.com/en/racing/2025/qatar"
+    },
+    "Abu Dhabi Grand Prix": {
+      "circuit_id": "yas_marina",
+      "file": "ae-2009",
+      "length": 5.281,
+      "turns": 16,
+      "laps": 58,
+      "distance": 306.183,
+      "source": "https://www.formula1.com/en/racing/2025/united-arab-emirates"
+    }
+  },
+  "2026": {
+    "Australian Grand Prix": {
+      "circuit_id": "albert_park",
+      "file": "au-1953",
+      "length": 5.278,
+      "turns": 14,
+      "laps": 58,
+      "distance": 306.124,
+      "source": "https://www.formula1.com/en/racing/2026/australia"
+    },
+    "Chinese Grand Prix": {
+      "circuit_id": "shanghai",
+      "file": "cn-2004",
+      "length": 5.451,
+      "turns": 16,
+      "laps": 56,
+      "distance": 305.066,
+      "source": "https://www.formula1.com/en/racing/2026/china"
+    },
+    "Japanese Grand Prix": {
+      "circuit_id": "suzuka",
+      "file": "jp-1962",
+      "length": 5.807,
+      "turns": 18,
+      "laps": 53,
+      "distance": 307.471,
+      "source": "https://www.formula1.com/en/racing/2026/japan"
+    },
+    "Miami Grand Prix": {
+      "circuit_id": "miami",
+      "file": "us-2022",
+      "length": 5.412,
+      "turns": 19,
+      "laps": 57,
+      "distance": 308.326,
+      "source": "https://www.formula1.com/en/racing/2026/miami"
+    },
+    "Canadian Grand Prix": {
+      "circuit_id": "villeneuve",
+      "file": "ca-1978",
+      "length": 4.361,
+      "turns": 14,
+      "laps": 70,
+      "distance": 305.27,
+      "source": "https://www.formula1.com/en/racing/2026/canada"
+    },
+    "Monaco Grand Prix": {
+      "circuit_id": "monaco",
+      "file": "mc-1929",
+      "length": 3.337,
+      "turns": 19,
+      "laps": 78,
+      "distance": 260.286,
+      "source": "https://www.formula1.com/en/racing/2026/monaco"
+    },
+    "Barcelona Grand Prix": {
+      "circuit_id": "catalunya",
+      "file": "es-1991",
+      "length": 4.657,
+      "turns": 14,
+      "laps": 66,
+      "distance": 307.236,
+      "source": "https://www.formula1.com/en/racing/2026/barcelona-catalunya"
+    },
+    "Austrian Grand Prix": {
+      "circuit_id": "red_bull_ring",
+      "file": "at-1969",
+      "length": 4.326,
+      "turns": 10,
+      "laps": 71,
+      "distance": 307.026,
+      "source": "https://www.formula1.com/en/racing/2026/austria"
+    },
+    "British Grand Prix": {
+      "circuit_id": "silverstone",
+      "file": "gb-1948",
+      "length": 5.891,
+      "turns": 18,
+      "laps": 52,
+      "distance": 306.198,
+      "source": "https://www.formula1.com/en/racing/2026/great-britain"
+    },
+    "Belgian Grand Prix": {
+      "circuit_id": "spa",
+      "file": "be-1925",
+      "length": 7.004,
+      "turns": 19,
+      "laps": 44,
+      "distance": 308.054,
+      "source": "https://www.formula1.com/en/racing/2026/belgium"
+    },
+    "Hungarian Grand Prix": {
+      "circuit_id": "hungaroring",
+      "file": "hu-1986",
+      "length": 4.381,
+      "turns": 14,
+      "laps": 70,
+      "distance": 306.63,
+      "source": "https://www.formula1.com/en/racing/2026/hungary"
+    },
+    "Dutch Grand Prix": {
+      "circuit_id": "zandvoort",
+      "file": "nl-1948",
+      "length": 4.259,
+      "turns": 14,
+      "laps": 72,
+      "distance": 306.592,
+      "source": "https://www.formula1.com/en/racing/2026/netherlands"
+    },
+    "Italian Grand Prix": {
+      "circuit_id": "monza",
+      "file": "it-1922",
+      "length": 5.793,
+      "turns": 11,
+      "laps": 53,
+      "distance": 306.72,
+      "source": "https://www.formula1.com/en/racing/2026/italy"
+    },
+    "Spanish Grand Prix": {
+      "circuit_id": "madring",
+      "file": "es-2026",
+      "length": 5.414,
+      "turns": 22,
+      "laps": 57,
+      "distance": 308.399,
+      "source": "https://www.formula1.com/en/racing/2026/spain"
+    },
+    "Azerbaijan Grand Prix": {
+      "circuit_id": "baku",
+      "file": "az-2016",
+      "length": 6.003,
+      "turns": 20,
+      "laps": 51,
+      "distance": 306.042,
+      "source": "https://www.formula1.com/en/racing/2026/azerbaijan"
+    },
+    "Bahrain Grand Prix in Malaysia": {
+      "circuit_id": "sepang",
+      "file": "my-1999",
+      "length": 5.543,
+      "turns": 15,
+      "laps": 56,
+      "distance": 310.398,
+      "source": "https://www.formula1.com/en/latest/article/circuit-guide-everything-you-need-to-know-about-the-sepang-international-circuit.2KTLvyxBXmwVftSJxmYeZ2"
+    },
+    "Singapore Grand Prix": {
+      "circuit_id": "marina_bay",
+      "file": "sg-2008",
+      "length": 4.927,
+      "turns": 19,
+      "laps": 62,
+      "distance": 305.337,
+      "source": "https://www.formula1.com/en/racing/2026/singapore"
+    },
+    "United States Grand Prix": {
+      "circuit_id": "americas",
+      "file": "us-2012",
+      "length": 5.513,
+      "turns": 20,
+      "laps": 56,
+      "distance": 308.432,
+      "source": "https://www.formula1.com/en/racing/2026/united-states"
+    },
+    "Mexico City Grand Prix": {
+      "circuit_id": "rodriguez",
+      "file": "mx-1962",
+      "length": 4.304,
+      "turns": 17,
+      "laps": 71,
+      "distance": 305.354,
+      "source": "https://www.formula1.com/en/racing/2026/mexico"
+    },
+    "Brazilian Grand Prix": {
+      "circuit_id": "interlagos",
+      "file": "br-1940",
+      "length": 4.309,
+      "turns": 15,
+      "laps": 71,
+      "distance": 305.879,
+      "source": "https://www.formula1.com/en/racing/2026/brazil"
+    },
+    "Las Vegas Grand Prix": {
+      "circuit_id": "vegas",
+      "file": "us-2023",
+      "length": 6.201,
+      "turns": 17,
+      "laps": 50,
+      "distance": 309.958,
+      "source": "https://www.formula1.com/en/racing/2026/las-vegas"
+    },
+    "Qatar Grand Prix": {
+      "circuit_id": "losail",
+      "file": "qa-2004",
+      "length": 5.419,
+      "turns": 16,
+      "laps": 57,
+      "distance": 308.611,
+      "source": "https://www.formula1.com/en/racing/2026/qatar"
+    },
+    "Abu Dhabi Grand Prix": {
+      "circuit_id": "yas_marina",
+      "file": "ae-2009",
+      "length": 5.281,
+      "turns": 16,
+      "laps": 58,
+      "distance": 306.188,
+      "source": "https://www.formula1.com/en/racing/2026/united-arab-emirates"
+    }
+  }
+}
