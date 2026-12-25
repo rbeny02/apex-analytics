@@ -1,0 +1,30 @@
+{
+    "Italian Grand Prix": {
+        "file": "it-1922",
+        "length": 5.793,
+        "turns": 11,
+        "laps": 53,
+        "distance": 306.720
+    },
+    "Austrian Grand Prix": {
+        "file": "at-1969",
+        "length": 4.318,
+        "turns": 10,
+        "laps": 71,
+        "distance": 306.452
+    },
+    "Dutch Grand Prix": {
+        "file": "nl-1948",
+        "length": 4.259,
+        "turns": 14,
+        "laps": 72,
+        "distance": 306.587
+    },
+    "British Grand Prix": {
+        "file": "gb-1948",
+        "length": 5.891,
+        "turns": 18,
+        "laps": 52,
+        "distance": 306.198
+    }
+}
